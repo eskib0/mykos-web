@@ -320,7 +320,9 @@ function App() {
               { name: 'Claude', color: 'bg-orange-500/20 text-orange-300 border-orange-500/30' },
               { name: 'OpenAI', color: 'bg-green-500/20 text-green-300 border-green-500/30' },
               { name: 'Gemini', color: 'bg-blue-500/20 text-blue-300 border-blue-500/30' },
+              { name: 'Qwen Code', color: 'bg-teal-500/20 text-teal-300 border-teal-500/30' },
               { name: 'Meta AI', color: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/30' },
+              { name: 'Grok', color: 'bg-fuchsia-500/20 text-fuchsia-300 border-fuchsia-500/30' },
               { name: 'Mistral', color: 'bg-amber-500/20 text-amber-300 border-amber-500/30' },
               { name: 'NVIDIA NIM', color: 'bg-lime-500/20 text-lime-300 border-lime-500/30' },
               { name: 'Kimi', color: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/30' },
@@ -328,6 +330,7 @@ function App() {
               { name: 'Ollama', color: 'bg-white/10 text-white/80 border-white/20' },
               { name: 'Strata CUDA', color: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30' },
               { name: 'llama.cpp', color: 'bg-rose-500/20 text-rose-300 border-rose-500/30' },
+              { name: 'ComfyUI', color: 'bg-pink-500/20 text-pink-300 border-pink-500/30' },
               { name: 'Whisper', color: 'bg-sky-500/20 text-sky-300 border-sky-500/30' },
             ].map((provider, index) => (
               <span
