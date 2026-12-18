@@ -12,19 +12,19 @@ export const translations = {
       install: 'Instalación',
     },
     hero: {
-      badge: 'v2.1.1 — Swarm, Cortex & OAuth Hardening',
+      badge: 'v2.2.0 — Swarm Factories, Bedrock & Qwen 4 Strata',
       subtitle: 'Plataforma personal de inteligencia artificial con pasarela multimodelo, enjambre multi-agente, bóveda Cortex, motor de voz bidireccional y apps nativas para',
       linux: 'Linux',
       and: 'y',
       windows: 'Windows',
-      tagline: 'Multi-Model AI Gateway · Hybrid Swarm & Cortex Graph · Local & Cloud Voice · CLI & Desktop Suite',
+      tagline: 'Multi-Model AI Gateway · Swarm Factories & Cortex Graph · Local & Cloud Voice · CLI & Desktop Suite',
       cta: 'Empezar ahora →',
       github: 'Ver en GitHub',
       stats: [
-        { value: '118', label: 'Rutas' },
-        { value: '63', label: 'Políticas HMAC' },
+        { value: '121', label: 'Rutas' },
+        { value: '66', label: 'Políticas HMAC' },
         { value: '207', label: 'Herramientas REA' },
-        { value: '12+', label: 'Proveedores IA' },
+        { value: '13+', label: 'Proveedores IA' },
       ],
     },
     teaser: {
@@ -40,12 +40,12 @@ export const translations = {
         {
           icon: '🔐',
           title: 'Gateway Seguro',
-          description: '118 rutas con 63 políticas HMAC firmadas, autoridad de permisos y almacén ACID con revisiones, diario rotativo y copias de seguridad.',
+          description: '121 rutas con 66 políticas HMAC firmadas, autoridad de permisos y almacén ACID con revisiones, diario rotativo y copias de seguridad.',
         },
         {
           icon: '🐝',
           title: 'MyKOS Swarm',
-          description: 'Motor multi-agente híbrido nube + GPU local sobre tablón #seq con @menciones, aprobaciones en línea, 5 plantillas en un clic y reportes a Cortex.',
+          description: 'Motor multi-agente híbrido nube + GPU local sobre tablón #seq con @menciones, 7 plantillas (incl. Factoría de Software de 4 agentes), timeout 900 s y reportes a Cortex.',
         },
         {
           icon: '🕸️',
@@ -55,12 +55,12 @@ export const translations = {
         {
           icon: '🧠',
           title: 'Multi-Modelo',
-          description: 'Claude, OpenAI Codex, Gemini, Qwen Code, Meta AI, Grok, Mistral, NVIDIA, Kimi y OpenRouter con autenticación dual OAuth + API Key.',
+          description: 'Claude, OpenAI Codex, Amazon Bedrock (AWS Login + SigV4), Gemini, Qwen Code, Meta AI, Grok, Mistral, NVIDIA, Kimi y OpenRouter con OAuth + API Key.',
         },
         {
           icon: '⚡',
           title: 'Inferencia Local',
-          description: 'Strata CUDA (125B MoE), llama.cpp CUDA y Ollama con gestión automática de VRAM y telemetría universal de tokens/s y TTFT.',
+          description: 'Strata CUDA (Qwen 4 35B-A3B / 125B MoE), llama.cpp CUDA (visión multimodal + reasoning_effort) y Ollama con gestión automática de VRAM y telemetría de tok/s y TTFT.',
         },
         {
           icon: '🎙️',
@@ -91,10 +91,10 @@ export const translations = {
       highlight: 'separada',
       subtitle: 'El Gateway decide y guarda. El Worker ejecuta. Frontera clara, seguridad total.',
       layers: [
-        { icon: '🌐', label: 'Navegador Web / UI (v2.1.1)', detail: 'http://127.0.0.1:3210 · Chat Markdown · Grafo Cortex · Tablón Swarm' },
-        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '118 rutas · 63 políticas HMAC · Bucle de chat · Almacén ACID' },
-        { icon: '⚙️', label: 'Trabajador Python (server.py)', detail: '127.0.0.1:3211 · Swarm Engine · Cortex Vault · HTTP interno con firma HMAC' },
-        { icon: '🧠', label: 'Motores y Proveedores', detail: 'Strata · llama.cpp · Ollama · Claude · OpenAI · Gemini · Qwen · Meta AI · Grok · Mistral · REA · ComfyUI' },
+        { icon: '🌐', label: 'Navegador Web / UI (v2.2.0)', detail: 'http://127.0.0.1:3210 · Chat Markdown · Grafo Cortex · Tablón Swarm' },
+        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '121 rutas · 66 políticas HMAC · Bucle de chat · Almacén ACID' },
+        { icon: '⚙️', label: 'Trabajador Python (server.py)', detail: '127.0.0.1:3211 · Core + 13 módulos tools · Swarm Factories · Cortex Vault · HMAC' },
+        { icon: '🧠', label: 'Motores y Proveedores', detail: 'Strata Qwen 4 · llama.cpp · Ollama · Bedrock · Claude · OpenAI · Gemini · Qwen · Meta AI · Grok · Mistral · REA · ComfyUI' },
       ],
       security: {
         title: 'Seguridad por diseño',
@@ -256,19 +256,19 @@ export const translations = {
       install: 'Install',
     },
     hero: {
-      badge: 'v2.1.1 — Swarm, Cortex & OAuth Hardening',
+      badge: 'v2.2.0 — Swarm Factories, Bedrock & Qwen 4 Strata',
       subtitle: 'Personal AI platform with multi-model gateway, hybrid multi-agent swarm, Cortex knowledge vault, bidirectional voice engine and native apps for',
       linux: 'Linux',
       and: 'and',
       windows: 'Windows',
-      tagline: 'Multi-Model AI Gateway · Hybrid Swarm & Cortex Graph · Local & Cloud Voice · CLI & Desktop Suite',
+      tagline: 'Multi-Model AI Gateway · Swarm Factories & Cortex Graph · Local & Cloud Voice · CLI & Desktop Suite',
       cta: 'Get started →',
       github: 'View on GitHub',
       stats: [
-        { value: '118', label: 'Routes' },
-        { value: '63', label: 'HMAC Policies' },
+        { value: '121', label: 'Routes' },
+        { value: '66', label: 'HMAC Policies' },
         { value: '207', label: 'REA Tools' },
-        { value: '12+', label: 'AI Providers' },
+        { value: '13+', label: 'AI Providers' },
       ],
     },
     teaser: {
@@ -284,12 +284,12 @@ export const translations = {
         {
           icon: '🔐',
           title: 'Secure Gateway',
-          description: '118 routes with 63 signed HMAC policies, permission authority and ACID store with revisions, rotating journal and backups.',
+          description: '121 routes with 66 signed HMAC policies, permission authority and ACID store with revisions, rotating journal and backups.',
         },
         {
           icon: '🐝',
           title: 'MyKOS Swarm',
-          description: 'Hybrid cloud + local GPU multi-agent engine over a #seq board with @mentions, inline approvals, 5 one-click templates and Cortex reports.',
+          description: 'Hybrid cloud + local GPU multi-agent engine over a #seq board with @mentions, 7 templates (incl. 4-Agent Software Factory), 900s timeout and Cortex reports.',
         },
         {
           icon: '🕸️',
@@ -299,12 +299,12 @@ export const translations = {
         {
           icon: '🧠',
           title: 'Multi-Model',
-          description: 'Claude, OpenAI Codex, Gemini, Qwen Code, Meta AI, Grok, Mistral, NVIDIA, Kimi and OpenRouter with dual OAuth + API Key auth.',
+          description: 'Claude, OpenAI Codex, Amazon Bedrock (AWS Login + SigV4), Gemini, Qwen Code, Meta AI, Grok, Mistral, NVIDIA, Kimi and OpenRouter with dual OAuth + API Key.',
         },
         {
           icon: '⚡',
           title: 'Local Inference',
-          description: 'Strata CUDA (125B MoE), llama.cpp CUDA and Ollama with automatic VRAM management and universal tok/s & TTFT telemetry.',
+          description: 'Strata CUDA (Qwen 4 35B-A3B / 125B MoE), llama.cpp CUDA (multimodal vision + reasoning_effort) and Ollama with automatic VRAM management and tok/s & TTFT telemetry.',
         },
         {
           icon: '🎙️',
@@ -335,10 +335,10 @@ export const translations = {
       highlight: 'architecture',
       subtitle: 'The Gateway decides and stores. The Worker executes. Clear boundary, total security.',
       layers: [
-        { icon: '🌐', label: 'Web Browser / UI (v2.1.1)', detail: 'http://127.0.0.1:3210 · Rich Markdown · Cortex Graph · Swarm Board' },
-        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '118 routes · 63 HMAC policies · Chat loop · ACID store' },
-        { icon: '⚙️', label: 'Python Worker (server.py)', detail: '127.0.0.1:3211 · Swarm Engine · Cortex Vault · Authenticated HMAC HTTP' },
-        { icon: '🧠', label: 'Engines & Providers', detail: 'Strata · llama.cpp · Ollama · Claude · OpenAI · Gemini · Qwen · Meta AI · Grok · Mistral · REA · ComfyUI' },
+        { icon: '🌐', label: 'Web Browser / UI (v2.2.0)', detail: 'http://127.0.0.1:3210 · Rich Markdown · Cortex Graph · Swarm Board' },
+        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '121 routes · 66 HMAC policies · Chat loop · ACID store' },
+        { icon: '⚙️', label: 'Python Worker (server.py)', detail: '127.0.0.1:3211 · Core + 13 tool modules · Swarm Factories · Cortex Vault · HMAC' },
+        { icon: '🧠', label: 'Engines & Providers', detail: 'Strata Qwen 4 · llama.cpp · Ollama · Bedrock · Claude · OpenAI · Gemini · Qwen · Meta AI · Grok · Mistral · REA · ComfyUI' },
       ],
       security: {
         title: 'Security by design',
