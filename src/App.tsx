@@ -496,6 +496,32 @@ function App() {
           </div>
 
           <div className={`transition-all duration-1000 delay-200 ${isVisible('install') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+              <a
+                href="https://github.com/eskib0/MyKOS/releases/download/v3.0.0/mykos_3.0.0_amd64.deb"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 hover:bg-emerald-500/20 transition-all"
+              >
+                <div>
+                  <div className="text-emerald-300 font-bold text-sm">🐧 {lang === 'es' ? 'Instalador Linux (.deb)' : 'Linux Installer (.deb)'}</div>
+                  <div className="text-xs text-gray-400 font-mono mt-0.5">mykos_3.0.0_amd64.deb · Debian / Ubuntu / Mint</div>
+                </div>
+                <span className="text-emerald-300 text-lg font-bold">⬇</span>
+              </a>
+              <a
+                href="https://github.com/eskib0/MyKOS/releases/download/v3.0.0/MyKOS-Setup-3.0.0.exe"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/30 hover:bg-cyan-500/20 transition-all"
+              >
+                <div>
+                  <div className="text-cyan-300 font-bold text-sm">🪟 {lang === 'es' ? 'Instalador Windows (.exe)' : 'Windows Installer (.exe)'}</div>
+                  <div className="text-xs text-gray-400 font-mono mt-0.5">MyKOS-Setup-3.0.0.exe · Full Offline (Node + Python)</div>
+                </div>
+                <span className="text-cyan-300 text-lg font-bold">⬇</span>
+              </a>
+            </div>
             <div className="flex gap-2 mb-6">
               <button
                 onClick={() => setInstallTab('linux')}

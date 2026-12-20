@@ -12,16 +12,16 @@ export const translations = {
       install: 'Instalación',
     },
     hero: {
-      badge: 'v2.2.0 — Swarm Factories, Bedrock & Qwen 4 Strata',
-      subtitle: 'Plataforma personal de inteligencia artificial con pasarela multimodelo, enjambre multi-agente, bóveda Cortex, motor de voz bidireccional y apps nativas para',
+      badge: 'v3.0.0 — Super Panel, Llamada Local Unificada (Igor) & Contexto 2M',
+      subtitle: 'Plataforma soberana de inteligencia artificial con Super Panel, pasarela multimodelo, enjambre Swarm, bóveda Cortex y voz 100% local con Igorito para',
       linux: 'Linux',
       and: 'y',
       windows: 'Windows',
-      tagline: 'Multi-Model AI Gateway · Swarm Factories & Cortex Graph · Local & Cloud Voice · CLI & Desktop Suite',
-      cta: 'Empezar ahora →',
+      tagline: 'Super Panel (Preview + PTY + CDP Browser) · Unified Local Voice (0 VRAM) · Swarm Factories & Cortex · 2M Context',
+      cta: 'Descargar v3.0.0 →',
       github: 'Ver en GitHub',
       stats: [
-        { value: '121', label: 'Rutas' },
+        { value: '129', label: 'Rutas' },
         { value: '66', label: 'Políticas HMAC' },
         { value: '207', label: 'Herramientas REA' },
         { value: '13+', label: 'Proveedores IA' },
@@ -39,8 +39,8 @@ export const translations = {
       items: [
         {
           icon: '🔐',
-          title: 'Gateway Seguro',
-          description: '121 rutas con 66 políticas HMAC firmadas, autoridad de permisos y almacén ACID con revisiones, diario rotativo y copias de seguridad.',
+          title: 'Gateway Seguro + Super Panel',
+          description: '129 rutas con 66 políticas HMAC firmadas, Super Panel unificado (vista previa de archivos, terminal PTY real opt-in y navegador CDP anti-SSRF) y almacén ACID.',
         },
         {
           icon: '🐝',
@@ -64,8 +64,8 @@ export const translations = {
         },
         {
           icon: '🎙️',
-          title: 'Voz Bidireccional',
-          description: 'Whisper (STT), Chatterbox (TTS GPU) y Kokoro (TTS CPU) en local, además de llamadas en tiempo real con OpenAI WebRTC y Gemini Live.',
+          title: 'Voz 100% Local Unificada',
+          description: 'Phonon-40M-ES (voz barítono Igor a 0 MB VRAM) + Whisper en local con ventana flotante Muse Igorito (4 estados) unificando voz y teclado, más OpenAI Realtime y Gemini Live.',
         },
         {
           icon: '🎨',
@@ -91,8 +91,8 @@ export const translations = {
       highlight: 'separada',
       subtitle: 'El Gateway decide y guarda. El Worker ejecuta. Frontera clara, seguridad total.',
       layers: [
-        { icon: '🌐', label: 'Navegador Web / UI (v2.2.0)', detail: 'http://127.0.0.1:3210 · Chat Markdown · Grafo Cortex · Tablón Swarm' },
-        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '121 rutas · 66 políticas HMAC · Bucle de chat · Almacén ACID' },
+        { icon: '🌐', label: 'Navegador Web / UI (v3.0.0)', detail: 'http://127.0.0.1:3210 · Super Panel · Ventana Muse Igorito · Grafo Cortex · Tablón Swarm' },
+        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '129 rutas · 66 políticas HMAC · Contexto hasta 2M · Parada en seco (■) · Almacén ACID' },
         { icon: '⚙️', label: 'Trabajador Python (server.py)', detail: '127.0.0.1:3211 · Core + 13 módulos tools · Swarm Factories · Cortex Vault · HMAC' },
         { icon: '🧠', label: 'Motores y Proveedores', detail: 'Strata Qwen 4 · llama.cpp · Ollama · Bedrock · Claude · OpenAI · Gemini · Qwen · Meta AI · Grok · Mistral · REA · ComfyUI' },
       ],
@@ -131,10 +131,10 @@ export const translations = {
         },
         {
           icon: '⚡',
-          name: 'Kokoro 82M (TTS CPU)',
-          model: 'Ultrarrápido · Sin VRAM',
-          description: 'Motor TTS ultrarrápido en CPU sin consumo de VRAM. Ideal cuando la GPU está al 100%.',
-          specs: ['Voces em_alex y ef_dora', 'Cero VRAM', 'Latencia mínima'],
+          name: 'Phonon-40M-ES (TTS CPU · Por defecto)',
+          model: 'Voz Igor · 0 MB VRAM · ~512 ms',
+          description: 'Motor TTS principal de v3.0.0 en CPU sin gastar VRAM, dejando el 100% de la GPU libre para el LLM en llamada local con Igorito.',
+          specs: ['Voz barítono Igor + 24 voces ES', '0 MB VRAM', 'Unificado con chat escrito'],
           color: 'from-emerald-500/20 to-teal-500/20 border-emerald-500/30',
         },
       ],
@@ -203,8 +203,8 @@ export const translations = {
         },
         {
           icon: '🖥️',
-          title: 'Terminal web bloqueada',
-          description: 'El endpoint /terminal permanece desactivado salvo que se habilite explícitamente con MYKOS_ENABLE_WEB_TERMINAL=1.',
+          title: 'Terminal PTY desconectada por defecto',
+          description: 'Las rutas /api/pty/* vienen bloqueadas de fábrica hasta activar mykos terminal on, depurando siempre tokens y claves API del entorno.',
         },
         {
           icon: '📁',
@@ -256,16 +256,16 @@ export const translations = {
       install: 'Install',
     },
     hero: {
-      badge: 'v2.2.0 — Swarm Factories, Bedrock & Qwen 4 Strata',
-      subtitle: 'Personal AI platform with multi-model gateway, hybrid multi-agent swarm, Cortex knowledge vault, bidirectional voice engine and native apps for',
+      badge: 'v3.0.0 — Super Panel, Unified Local Voice (Igor) & 2M Context',
+      subtitle: 'Sovereign AI platform with Antigravity-style Super Panel, multi-model gateway, hybrid Swarm, Cortex vault and 100% local voice with Igorito for',
       linux: 'Linux',
       and: 'and',
       windows: 'Windows',
-      tagline: 'Multi-Model AI Gateway · Swarm Factories & Cortex Graph · Local & Cloud Voice · CLI & Desktop Suite',
-      cta: 'Get started →',
+      tagline: 'Super Panel (Preview + PTY + CDP Browser) · Unified Local Voice (0 VRAM) · Swarm Factories & Cortex · 2M Context',
+      cta: 'Download v3.0.0 →',
       github: 'View on GitHub',
       stats: [
-        { value: '121', label: 'Routes' },
+        { value: '129', label: 'Routes' },
         { value: '66', label: 'HMAC Policies' },
         { value: '207', label: 'REA Tools' },
         { value: '13+', label: 'AI Providers' },
@@ -283,8 +283,8 @@ export const translations = {
       items: [
         {
           icon: '🔐',
-          title: 'Secure Gateway',
-          description: '121 routes with 66 signed HMAC policies, permission authority and ACID store with revisions, rotating journal and backups.',
+          title: 'Secure Gateway + Super Panel',
+          description: '129 routes with 66 signed HMAC policies, unified Super Panel (file preview, opt-in real PTY terminal & anti-SSRF CDP browser) and ACID store.',
         },
         {
           icon: '🐝',
@@ -308,8 +308,8 @@ export const translations = {
         },
         {
           icon: '🎙️',
-          title: 'Bidirectional Voice',
-          description: 'Whisper (STT), Chatterbox (GPU TTS) and Kokoro (CPU TTS) locally, plus low-latency real-time calls via OpenAI WebRTC and Gemini Live.',
+          title: 'Unified 100% Local Voice',
+          description: 'Phonon-40M-ES (Igor baritone voice at 0 MB VRAM) + local Whisper with Muse floating Igorito card unifying voice & keyboard, plus OpenAI Realtime and Gemini Live.',
         },
         {
           icon: '🎨',
@@ -335,8 +335,8 @@ export const translations = {
       highlight: 'architecture',
       subtitle: 'The Gateway decides and stores. The Worker executes. Clear boundary, total security.',
       layers: [
-        { icon: '🌐', label: 'Web Browser / UI (v2.2.0)', detail: 'http://127.0.0.1:3210 · Rich Markdown · Cortex Graph · Swarm Board' },
-        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '121 routes · 66 HMAC policies · Chat loop · ACID store' },
+        { icon: '🌐', label: 'Web Browser / UI (v3.0.0)', detail: 'http://127.0.0.1:3210 · Super Panel · Muse Igorito Window · Cortex Graph · Swarm Board' },
+        { icon: '🔐', label: 'MyKOS Gateway (Node.js)', detail: '129 routes · 66 HMAC policies · Up to 2M Context · Instant Stop (■) · ACID store' },
         { icon: '⚙️', label: 'Python Worker (server.py)', detail: '127.0.0.1:3211 · Core + 13 tool modules · Swarm Factories · Cortex Vault · HMAC' },
         { icon: '🧠', label: 'Engines & Providers', detail: 'Strata Qwen 4 · llama.cpp · Ollama · Bedrock · Claude · OpenAI · Gemini · Qwen · Meta AI · Grok · Mistral · REA · ComfyUI' },
       ],
@@ -375,10 +375,10 @@ export const translations = {
         },
         {
           icon: '⚡',
-          name: 'Kokoro 82M (CPU TTS)',
-          model: 'Ultra-fast · No VRAM',
-          description: 'Ultra-fast CPU TTS engine with zero VRAM consumption. Ideal when GPU is at 100%.',
-          specs: ['em_alex & ef_dora voices', 'Zero VRAM', 'Minimal latency'],
+          name: 'Phonon-40M-ES (CPU TTS · Default)',
+          model: 'Igor Voice · 0 MB VRAM · ~512 ms',
+          description: 'Default v3.0.0 CPU TTS engine using zero VRAM, leaving 100% of GPU memory free for your local LLM during live Igorito calls.',
+          specs: ['Igor baritone + 24 ES voices', 'Zero VRAM', 'Unified with typed chat'],
           color: 'from-emerald-500/20 to-teal-500/20 border-emerald-500/30',
         },
       ],
@@ -447,8 +447,8 @@ export const translations = {
         },
         {
           icon: '🖥️',
-          title: 'Web terminal locked',
-          description: 'The /terminal endpoint stays disabled unless explicitly enabled with MYKOS_ENABLE_WEB_TERMINAL=1.',
+          title: 'PTY terminal locked by default',
+          description: 'The /api/pty/* routes stay disabled out of the box until enabled via mykos terminal on, scrubbing tokens and API keys from the environment.',
         },
         {
           icon: '📁',
